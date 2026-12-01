@@ -18,7 +18,7 @@ Windows environment-variable manager: a C# .NET 10 command-line tool that reads 
 - `env-manager.csproj` holds the app version; release-please keeps `frontend/package.json` and `frontend/src-tauri/tauri.conf.json` in step with it, and `build.mjs` aborts on a stale CLI binary. The two Rust crate manifests still say `0.12.0`; that drift is tracked separately.
 - Changing `installer.wxs` must pass three real acceptance layers: WiX structural compilation (`scripts/build.mjs` compiles `installer.wxs` into the MSI, so structure errors fail the build — but only when WiX 3.14 is present: set the `WIX` env var or install WiX 3.14; without it, build.mjs logs "WiX tools not found, skipping MSI" and skips the MSI, leaving structure errors hidden on a local build), the five-cell silent MSI install/upgrade matrix (`scripts/test-msi-upgrade-matrix.ps1` and the `msi-upgrade-matrix` job in `.github/workflows/build.yml`), and the four-step silent msiexec runbook in `docs/build-and-release.md`.
 - `GLOSSARY.md` owns vocabulary. The nine locale READMEs follow the English original and are updated by their own tickets.
-- Version control is `but` (GitButler). No push, merge, tag, release or secret change without an explicit instruction.
+- Version control is plain `git`. No push, merge, tag, release or secret change without an explicit instruction.
 
 ## Agent skills
 
