@@ -1,0 +1,10 @@
+# Graphify: extra exclusions beyond .gitignore (local scratch, generated output)
+.workbuddy/
+.test-logs/
+.test-backups/
+.scratch/
+StrykerOutput/
+graphify-out/
+node_modules/
+release/
+dist/

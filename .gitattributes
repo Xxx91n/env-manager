@@ -50,3 +50,4 @@
 # Generated / lockfile merges are noisy; keep them text but do not diff.
 package-lock.json -diff
 Cargo.lock        -diff
+graphify-out/graph.json merge=graphify
