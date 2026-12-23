@@ -92,3 +92,4 @@ test-results/
 
 # === Graphify knowledge graph (local, regenerated per machine) ===
 graphify-out/
+.archify/
